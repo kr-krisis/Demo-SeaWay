@@ -10,8 +10,9 @@
 * `assets/` — зібраний React-застосунок (Vite).
 * QR-код генерується на сторінці сам із її адреси. На десктопі він показаний поруч із вступом, там же є кнопка «Завантажити QR» для презентації.
 
-Статичний сайт без збірки: у Vercel Framework Preset — **Other**, Build Command і Output Directory лишаються порожніми.
-Пряме посилання одразу на тур: `/#tour`.
+Статичний сайт без збірки, публікується через **GitHub Pages**: Settings → Pages → Deploy from a branch → `main` / `(root)`.
+Адреса: https://kr-krisis.github.io/Demo-SeaWay/ (одразу тур: `…/Demo-SeaWay/#tour`).
+Можна розгорнути й на Vercel: Framework Preset — **Other**, Build Command і Output Directory лишаються порожніми.
 
 ### Як оновити
 
